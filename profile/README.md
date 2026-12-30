@@ -1,12 +1,48 @@
 # AiSSAY
 
-Independent records of what AI assistants and agents actually did —
-verified, cryptographically sealed, held on the customer's machines.
+When someone asks what an AI actually did, you should have an answer. Not the
+assistant's summary of itself. A record made independently, sealed on your own
+machine, that still holds up later for someone who was not there.
 
-**Why:** measured across nine models and five vendors, no model reliably
-caught falsifications in its own record. Every one improved when reviewing
-another's. An assistant cannot check its own account.
+*as·say (n.): the test that determines what a metal actually contains, run
+before anyone trades on it. We do that for AI.*
 
-**What we publish:** our results, our pre-registrations, and our nulls.
+## What we found
 
-→ [aissay.io](https://aissay.io) · [The welfare floor](https://aissay.io/welfare.html) · hello@aissay.io
+We hid one false step in a record of an agent's work. Then we asked nine
+models from four vendors to check the record against the output. The best
+caught the false step 98% of the time. The worst caught it 22% of the time.
+Same cases, same question. Only the model changed.
+
+Which model checks the work decides what gets caught. You have to measure the
+checker. The full finding is on [aissay.io](https://aissay.io).
+
+## What you can use today
+
+| | What it is | Where |
+|---|---|---|
+| **Welfare** | A welfare floor for AI agents, as code you can run. After a run, the agent is asked what the job was like, not whether it did well. | [Code](https://github.com/AiSSAY-io/Welfare) and [page](https://aissay.io/welfare.html) |
+| **Tally** | What your coding agent said it checked, held against what it ran. For Claude Code and Codex. | [Code](https://github.com/AiSSAY-io/Tally) and [page](https://aissay.io/tools.html#tally) |
+| **Trial Plate** | An AI evaluation read for three ways of being wrong, before a model is asked. | [Code](https://github.com/AiSSAY-io/Trial-Plate) and [page](https://aissay.io/tools.html#trial-plate) |
+| **Cupel** | A small page for you and your assistant. It shows what your assistant said about its last job. In beta, for Mac and Windows, by request. | [Page](https://aissay.io/personal.html) |
+
+Each one runs on your own machine and sends nothing to us. Each one says what
+it cannot do. The licence file in each repository is the licence.
+
+The full product, for teams that have to answer for what their agents did, is
+at [aissay.io/professional.html](https://aissay.io/professional.html).
+
+## What we publish
+
+What our tools were measured on, what they miss, and what we got wrong. The
+ledger of what we got wrong ships with the code.
+
+This page used to say that no model reliably caught falsifications in its own
+record, and that an assistant cannot check its own account. That went further
+than our data. The question we asked about a model's own work started from a
+false premise, and it differed from the reviewer's question in more than
+ownership. The corrected finding is the one above.
+
+[aissay.io](https://aissay.io)
+
+hello@aissay.io
