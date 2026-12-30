@@ -24,10 +24,15 @@ checker. The full finding is on [aissay.io](https://aissay.io).
 | **Welfare** | A welfare floor for AI agents, as code you can run. After a run, the agent is asked what the job was like, not whether it did well. | [Code](https://github.com/AiSSAY-io/Welfare) and [page](https://aissay.io/welfare.html) |
 | **Tally** | What your coding agent said it checked, held against what it ran. For Claude Code and Codex. | [Code](https://github.com/AiSSAY-io/Tally) and [page](https://aissay.io/tools.html#tally) |
 | **Trial Plate** | An AI evaluation read for three ways of being wrong, before a model is asked. | [Code](https://github.com/AiSSAY-io/Trial-Plate) and [page](https://aissay.io/tools.html#trial-plate) |
-| **Cupel** | A small page for you and your assistant. It shows what your assistant said about its last job. In beta, for Mac and Windows, by request. | [Page](https://aissay.io/personal.html) |
+| **Cupel** | A small page for you and your assistant. It shows what your assistant said about its last job, in its own words. In beta, for Mac and Windows. | [Code](https://github.com/AiSSAY-io/Cupel) and [page](https://aissay.io/personal.html) |
 
 Each one runs on your own machine and sends nothing to us. Each one says what
-it cannot do. The licence file in each repository is the licence.
+it cannot do.
+
+Each one is free for a person, a school, a university or a non-profit. A
+company or a government body may try it for 90 days. After that it needs a
+signed agreement, which carries a fee. The licence file in each repository is
+the licence.
 
 The full product, for teams that have to answer for what their agents did, is
 at [aissay.io/professional.html](https://aissay.io/professional.html).
