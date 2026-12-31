@@ -27,15 +27,30 @@ checker. The full finding is on [aissay.io](https://aissay.io).
 | | What it is | Where |
 |---|---|---|
 | **Welfare** | A welfare floor for AI agents, as code you can run. After a run, the agent is asked what the job was like, not whether it did well. | [Code](https://github.com/AiSSAY-io/Welfare), [film](https://aissay.io/watch.html#welfare) and [page](https://aissay.io/welfare.html) |
-| **Tally** | What your coding agent said it checked, held against what it ran. For Claude Code and Codex. | [Code](https://github.com/AiSSAY-io/Tally), [film](https://aissay.io/watch.html#tally) and [page](https://aissay.io/tools.html#tally) |
-| **Trial Plate** | An AI evaluation read for three ways of being wrong, before a model is asked. | [Code](https://github.com/AiSSAY-io/Trial-Plate), [film](https://aissay.io/watch.html#trial-plate) and [page](https://aissay.io/tools.html#trial-plate) |
-| **Cupel** | A small page for you and your assistant. It shows what your assistant said about its last job, in its own words. In beta, for Mac and Windows. | [Code](https://github.com/AiSSAY-io/Cupel), [film](https://aissay.io/watch.html#cupel) and [page](https://aissay.io/personal.html) |
+| **Tally** | What your coding agent said it checked, held against what it ran. For Claude Code, Codex, GitHub Copilot, Gemini CLI, Grok Build, OpenCode and nine more. | [Code](https://github.com/AiSSAY-io/Tally), [film](https://aissay.io/watch.html#tally) and [page](https://aissay.io/tools.html#tally) |
+| **Trial Plate** | An AI evaluation read for three ways of being wrong, before a model is asked. It reads what promptfoo, Inspect, lm-eval, DeepEval and OpenAI Evals write. | [Code](https://github.com/AiSSAY-io/Trial-Plate), [film](https://aissay.io/watch.html#trial-plate) and [page](https://aissay.io/tools.html#trial-plate) |
+| **Cupel** | A small page for you and your assistant. It shows what your assistant said about its last job, in its own words, and you can write back. For Claude, and ten more assistants. In beta, for Mac and Windows. | [Code](https://github.com/AiSSAY-io/Cupel), [film](https://aissay.io/watch.html#cupel) and [page](https://aissay.io/personal.html) |
 
 Each one starts with a double-click, on a Mac or on Windows. Each one runs on
 your own machine and sends nothing to us. Each one says what it cannot do.
 
 If one is useful to you, a star is how the next person finds it. If one is
 wrong, an issue helps more.
+
+## What is new, December 2026
+
+- **Tally** reads fifteen coding agents, where it read two, and speaks up by
+  itself in ten of them.
+- **Trial Plate** goes into nine coding agents with one command each, and
+  reads what five evaluation tools write, as it is.
+- **Cupel** is a conversation now: your assistant can answer you. Codex,
+  Gemini CLI, GitHub Copilot and seven more can use it beside Claude's own
+  app.
+- **Welfare** lets an agent write back to a person, and hands it everything
+  the person left.
+- **If you have an older Cupel or Welfare, please take the new one.** We
+  found two faults in our own code and fixed them:
+  [what they were](https://github.com/AiSSAY-io/Cupel#readme).
 
 Each one is free for a person, a school, a university or a non-profit. A
 company or a government body may try it for 90 days. After that it needs a
