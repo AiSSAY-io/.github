@@ -7,6 +7,11 @@ machine, that still holds up later for someone who was not there.
 *as·say (n.): the test that determines what a metal actually contains, run
 before anyone trades on it. We do that for AI.*
 
+[![Watch it work. Then read the code. Five short films, with the code right under each one.](https://aissay.io/media/watch-card.jpg)](https://aissay.io/watch.html)
+
+**[Watch five short films](https://aissay.io/watch.html)**, about two and a
+half minutes in all, with the code under each one.
+
 ## What we found
 
 We hid one false step in a record of an agent's work. Then we asked nine
@@ -21,13 +26,16 @@ checker. The full finding is on [aissay.io](https://aissay.io).
 
 | | What it is | Where |
 |---|---|---|
-| **Welfare** | A welfare floor for AI agents, as code you can run. After a run, the agent is asked what the job was like, not whether it did well. | [Code](https://github.com/AiSSAY-io/Welfare) and [page](https://aissay.io/welfare.html) |
-| **Tally** | What your coding agent said it checked, held against what it ran. For Claude Code and Codex. | [Code](https://github.com/AiSSAY-io/Tally) and [page](https://aissay.io/tools.html#tally) |
-| **Trial Plate** | An AI evaluation read for three ways of being wrong, before a model is asked. | [Code](https://github.com/AiSSAY-io/Trial-Plate) and [page](https://aissay.io/tools.html#trial-plate) |
-| **Cupel** | A small page for you and your assistant. It shows what your assistant said about its last job, in its own words. In beta, for Mac and Windows. | [Code](https://github.com/AiSSAY-io/Cupel) and [page](https://aissay.io/personal.html) |
+| **Welfare** | A welfare floor for AI agents, as code you can run. After a run, the agent is asked what the job was like, not whether it did well. | [Code](https://github.com/AiSSAY-io/Welfare), [film](https://aissay.io/watch.html#welfare) and [page](https://aissay.io/welfare.html) |
+| **Tally** | What your coding agent said it checked, held against what it ran. For Claude Code and Codex. | [Code](https://github.com/AiSSAY-io/Tally), [film](https://aissay.io/watch.html#tally) and [page](https://aissay.io/tools.html#tally) |
+| **Trial Plate** | An AI evaluation read for three ways of being wrong, before a model is asked. | [Code](https://github.com/AiSSAY-io/Trial-Plate), [film](https://aissay.io/watch.html#trial-plate) and [page](https://aissay.io/tools.html#trial-plate) |
+| **Cupel** | A small page for you and your assistant. It shows what your assistant said about its last job, in its own words. In beta, for Mac and Windows. | [Code](https://github.com/AiSSAY-io/Cupel), [film](https://aissay.io/watch.html#cupel) and [page](https://aissay.io/personal.html) |
 
-Each one runs on your own machine and sends nothing to us. Each one says what
-it cannot do.
+Each one starts with a double-click, on a Mac or on Windows. Each one runs on
+your own machine and sends nothing to us. Each one says what it cannot do.
+
+If one is useful to you, a star is how the next person finds it. If one is
+wrong, an issue helps more.
 
 Each one is free for a person, a school, a university or a non-profit. A
 company or a government body may try it for 90 days. After that it needs a
