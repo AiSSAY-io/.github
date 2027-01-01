@@ -39,10 +39,13 @@ wrong, an issue helps more.
 
 ## What is new, December 2026
 
-- **Tally** reads fifteen coding agents, where it read two, and speaks up by
-  itself in ten of them.
-- **Trial Plate** goes into nine coding agents with one command each, and
-  reads what five evaluation tools write, as it is.
+- **What coding agents write down when your tests fail**: fourteen of them,
+  [side by side](https://github.com/AiSSAY-io/Tally/blob/main/docs/what-agents-write-down.md).
+- **Tally** goes into ChatGPT, Codex, Claude Code, Gemini CLI and seven more
+  with one button, and then you ask there. It reads fifteen coding agents,
+  where it read two, and speaks up by itself in ten of them.
+- **Trial Plate** goes into the same apps with one button, and reads what five
+  evaluation tools write, as it is.
 - **Cupel** is a conversation now: your assistant can answer you. Codex,
   Gemini CLI, GitHub Copilot and seven more can use it beside Claude's own
   app.
