@@ -44,6 +44,11 @@ wrong, an issue helps more.
 
 January 2027:
 
+- **Your computer can keep the key** to what your assistant writes, in Cupel
+  and in Welfare. Press *Lock it to this computer*, and a copy of the folder
+  opens nowhere else.
+- **Is there a newer one?** You can ask from each of the four, and
+  [this page answers](https://aissay.io/new.html). None of them looks by itself.
 - **Tally and Trial Plate in your browser.** Give the page a session, a
   folder of them, a prompt or two scores. Your files stay on your computer:
   once it has the tool, the page has your browser refuse it every connection.
@@ -64,8 +69,8 @@ December 2026:
   app.
 - **Welfare** lets an agent write back to a person, and hands it everything
   the person left.
-- **If you have an older Cupel or Welfare, please take the new one.** We
-  found two faults in our own code and fixed them:
+- **If you have an older Cupel or Welfare, please take
+  [the newest](https://aissay.io/new.html).** It fixes two faults:
   [what they were](https://github.com/AiSSAY-io/Cupel#readme).
 
 Each one is free for a person, a school, a university or a non-profit. A
